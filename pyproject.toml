@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "dash-sales-dashboard"
+version = "1.0.0"
+description = "Sales Dashboard Application"
+authors = ["Your Name <your@email.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+dash = "^3.0.3"
+Flask = "^3.0.3"
+Flask-Login = "^0.6.3"
+pandas = "^2.2.3"
+plotly = "^6.0.1"
+numpy = "^2.2.5"
+gunicorn = "^21.2.0"
+Werkzeug = "^3.0.6"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
